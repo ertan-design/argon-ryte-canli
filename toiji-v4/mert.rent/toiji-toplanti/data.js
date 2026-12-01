@@ -1,0 +1,35 @@
+(() => {
+  const info={
+    pigment:{brand:'Pigment',scope:'Baskı merkezi',title:'Baskıyı üretime hazırla.',desc:'Yüzeyi, katmanları ve tirajı birlikte planla. Bir üretim fikrini ölçülebilir baskı işine dönüştür.',simulation:'Baskı planı',note:'Tiraj ve baskı alanını değiştir. Net alanı ve örnek fire payıyla malzeme alanını karşılaştır.',preview:'Mürekkep katmanları ve kayıt payı',
+      inputs:[['format','Tabaka ölçüsü','select',[['a3','A3 · 297 × 420 mm'],['b2','B2 · 500 × 707 mm'],['panel','Panel · 700 × 1000 mm']],'b2'],['copies','Tiraj','range',20,2000,20,240,'adet'],['layer','Renk katmanı','range',1,4,1,4,'katman'],['waste','Fire payı','range',0,15,1,6,'%']],
+      info:[['Numune','Renk katmanlarının çakışmasını, yüzeyi ve baskı alanını numunede sınayın.'],['Kısa seri','Tiraj ve tabaka enini birlikte belirleyin.'],['Teslim','Taslağı alın. Malzeme ve renk onayını siparişten önce tamamlayın.']]},
+    vav:{brand:'VAV',scope:'Tekstil üretimi',title:'Kumaşı ölçüden başlat.',desc:'Kumaş eni, boyu ve gramajı birlikte belirlenir. Hat, metreyi ve ağırlığı üretim öncesinde görünür kılar.',simulation:'Kumaş miktarı',note:'Gramajı ve top ölçülerini değiştirerek net kumaş alanını ve yaklaşık ağırlığı gör.',preview:'Dokuma sıklığı ve kumaş ruloları',
+      inputs:[['fabric','Doku','select',[['duz','Düz dokuma'],['dim','Dimi'],['kanvas','Kanvas']],'dim'],['width','Top eni','range',100,220,5,150,'cm'],['length','Top boyu','range',10,120,5,45,'m'],['weight','Gramaj','range',110,550,10,260,'g/m²']],
+      info:[['Numune','Düz dokuma, dimi ve kanvas arasında doku dili seçin.'],['Top planı','En ve boyu gramajla birleştirerek stok alanını hesaplayın.'],['Üretim','Kesim payı ve çekme testini üretimden önce ölçün.']]},
+    mert:{brand:'Mert',scope:'Endüstriyel reklam ve kent mobilyası',title:'Kentin dış mekânını kur.',desc:'Ataşehir ve Finans Merkezi için oturma modülleri, yönlendirme yüzeyleri ve otonom kabin konseptleri.',simulation:'Dış mekân dizilimi',note:'Modül türünü ve adedi seç. Örnek yerleşim alanını ve geçiş koridorunu gör.',preview:'Finans Merkezi için örnek dizilim',
+      inputs:[['unit','Modül','select',[['bench','Dış oturum bankı'],['cabin','Otonom kabin'],['planter','Saksılı oturum']],'bench'],['units','Modül sayısı','range',1,8,1,5,'modül'],['walk','Geçiş boşluğu','range',1.2,3.6,.1,2.1,'m'],['rows','Yerleşim','select',[['1','Tek sıra'],['2','Çift sıra']],'2']],
+      info:[['Oturma','Tek ve çift sıralı oturum modüllerini karşılaştırın.'],['Otonom kabin','Enerji ve servis erişimi için saha verisini taslağa ekleyin.'],['Yönlendirme','Endüstriyel tabela ve kullanıcı akışını yerleşimle birlikte düşünün.']]},
+    zehra:{brand:'Zehra',scope:'Tasarım ve prototip atölyesi',title:'Bir fikri numunede gör.',desc:'Işık, yüzey ve mekân fikrini bir araya getir. Prototip panelinin açıklığını ve tekrarını sınayarak ilk taslağı çıkar.',simulation:'Modüler panel',note:'Panel açıklığı ve tekrar sayısını değiştir. Örnek boşluk alanının nasıl değiştiğini gör.',preview:'Işık geçişi ve panel tekrarı',
+      inputs:[['surface','Yüzey','select',[['clay','Toprak tonu'],['linen','Keten tonu'],['night','Gece tonu']],'clay'],['repeat','Panel tekrarı','range',2,12,1,6,'panel'],['aperture','Panel açıklığı','range',15,80,5,45,'%'],['height','Panel yüksekliği','range',1.2,3,.1,2.3,'m']],
+      info:[['Işık','Yüzey ve açıklığı birlikte değerlendir.'],['Ölçek','Tek modül ile birden çok tekrar arasındaki oranı gör.'],['Numune','Kurulan taslağı indir ve fiziksel numuneyle karşılaştır.']]}
+  };
+  const domains={
+  'pigment.food':['pigment','Gıda ambalajı','Ambalaj yüzeyinde baskı kurgusu.'], 'pigment.forum':['pigment','Renk laboratuvarı','Renk katmanlarını ve referans numuneyi karşılaştır.'],
+  'pigment.help':['pigment','Baskı hazırlık','Ölçü ve dosya hazırlığını üretim öncesinde kontrol et.'], 'pigment.makeup':['pigment','Kozmetik baskı','Kutu, etiket ve numune yüzeyleri için baskı hazırlığı.'],
+  'pigment.media':['pigment','Görsel üretim','Bir görsel serinin baskı alanını ve tirajını birlikte planla.'], 'pigment.rest':['pigment','Menü ve sunum baskısı','Masa üstü ve menü baskıları için ölçü ve tirajı hazırla.'],
+  'pigment.tattoo':['pigment','Desen aktarımı','Desen katmanları ve prova yüzeyini karşılaştır.'], 'pingment.garden':['pigment','Dış mekân baskısı','Açık alan için numune, yüzey ve baskı alanını hazırla.'],
+  'vav.center':['vav','Tekstil üretim merkezi','Tekstil topunu en, boy ve gramajla hesapla.'],'vav.enterprises':['vav','Kurumsal tekstil','Kurumsal kumaş serilerinde numune ve üretim miktarını planla.'],
+  'vav.family':['vav','Ev ve yaşam tekstili','Yaşam alanları için kumaş dokusunu ve top ihtiyacını karşılaştır.'],'vav.fitness':['vav','Hareket tekstili','Spor tekstilinde doku, gramaj ve rakamları birlikte değerlendir.'],
+  'vav.motorcycles':['vav','Sürüş tekstili','Sürüş giysisi kumaşı için malzeme taslağı hazırla.'],'vav.ninja':['vav','İş ve saha tekstili','Saha ürünleri için lif ve top gereksinimini hesapla.'],
+  'vav.sale':['vav','Tekstil tedarik','Basit kumaş planından tedarik ihtiyacına geç.'],'vav.solutions':['vav','Tekstil çözümleri','Doku ve gramaj seçeneklerini aynı plan üzerinde karşılaştır.'],
+  'mert.cafe':['mert','Dış oturum','Kafe terası için tek ve çift sıralı bank yerleşimleri.'],'mert.center':['mert','Finans Merkezi mobilyası','Dış oturum, servis kabini ve yönlendirmeyi aynı kent sahnesinde dene.'],
+  'mert.city':['mert','Ataşehir kent mobilyası','Yeni sokak oturumlarını modüler bir sahnede sınayın.'],'mert.ink':['mert','Endüstriyel reklam','Tabela ve dış mekân görsel üretimini oturum akışıyla birlikte düşün.'],
+  'mert.mobi':['mert','Otonom kabin','Kabin adedi ve erişim boşluğu arasındaki ilişkiyi incele.'],'mert.rent':['mert','Geçici kent modülleri','Etkinlik ve geçici kullanım için örnek kent dizilimi.'],
+  'zehrac.com':['zehra','Desen ve prototip','Deseni mimari panel tekrarına dönüştür.'],'zehra-cevik.com':['zehra','Mekân prototipi','Yüzey kararlarını ve ışık geçişini küçük hacimde sınayın.'],
+  'zehracevik.com':['zehra','Denge prototipi','Panel derinliğini ve tekrarını karşılaştır.'],'zehracevik.live':['zehra','Canlı numune','Bir numuneyi yüzey ve açıklık değişirken göster.'],
+  'zehracevik.net':['zehra','Malzeme ağı','Yüzey prototiplerini tek çalışma alanında kıyasla.'],'zehracevik.online':['zehra','Dijital prototip','Dokuyu ve panel açıklığını sayısal taslakla eşleştir.'],
+  'zehracevik.org':['zehra','Açık tasarım atölyesi','Bir panel oranını deneyip sonucu aktar.'],'zehracevik.studio':['zehra','SanArt Studio','Bir yüzey değişince ışığın ve panelin nasıl göründüğünü sınayın.']
+  };
+  const experiments={pigment:'https://nami-sekiz-atolye-20261201.vercel.app/pigment-forum/alan.html',vav:'https://nami-sekiz-atolye-20261201.vercel.app/vav-solutions/alan.html',mert:'https://nami-sekiz-atolye-20261201.vercel.app/mert-center/alan.html',zehra:'https://nami-sekiz-atolye-20261201.vercel.app/zehracevik-studio/alan.html'};
+  window.toiji={info,domains,experiments};
+})();
