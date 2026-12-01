@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>✨ HYPER-AR · GPU WebGL2 Raymarched 12-Bant Uzamsal Sahne (r34)</title>
+<style>
+:root{--bg:#040408;--ivory:#f4efe6;--mut:rgba(244,239,230,.62);--gold:#d8b674;--grape:#c085fd;--glass:rgba(10,10,18,.62);--bdr:rgba(192,133,253,.28);--serif:Georgia,"Times New Roman",serif;--sans:"Segoe UI",system-ui,sans-serif;--mono:Consolas,monospace}
+*{box-sizing:border-box;user-select:none}html,body{margin:0;height:100%;background:var(--bg);color:var(--ivory);font:14px/1.45 var(--sans);overflow:hidden}
+#camBg{position:fixed;inset:0;width:100vw;height:100vh;object-fit:cover;opacity:0;transition:opacity .4s;z-index:0}
+#camBg.on{opacity:.42}
+#gl{position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:1;cursor:grab}
+#gl:active{cursor:grabbing}
+.top{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 26px;pointer-events:none}
+.brand{font:700 11.5px/1 var(--sans);letter-spacing:4px;text-transform:uppercase;color:var(--grape);pointer-events:auto}
+.nav{display:flex;gap:14px;flex-wrap:wrap;pointer-events:auto}
+.nav a{color:var(--mut);text-decoration:none;font-size:11px;letter-spacing:1.8px;text-transform:uppercase}.nav a:hover{color:var(--ivory)}
+.copy{position:fixed;left:26px;top:84px;z-index:10;max-width:460px;pointer-events:none}
+.copy h1{margin:0 0 8px;font:400 clamp(30px,4.5vw,54px)/1.03 var(--serif);text-shadow:0 12px 40px rgba(0,0,0,.85)}
+.copy p{margin:0;color:var(--mut);font-size:13.5px;max-width:360px}
+.hud{position:fixed;right:26px;top:84px;z-index:10;text-align:right;font:11px/1.6 var(--mono);color:var(--mut);pointer-events:none}
+.hud b{color:var(--gold)}
+.dock{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:12;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;padding:11px 16px;background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--bdr);border-radius:999px;max-width:95vw}
+.pbtn{background:transparent;color:var(--ivory);border:1px solid var(--bdr);border-radius:999px;padding:7px 14px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.pbtn:hover,.pbtn.on{background:linear-gradient(135deg,#9334ea,#d8b674);color:#06060b;border-color:transparent;font-weight:700}
+.ctrl{display:flex;align-items:center;gap:6px;font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mut)}
+input[type=range]{width:72px;accent-color:var(--grape)}
+@media(max-width:740px){.hud{display:none}.dock{border-radius:18px;bottom:12px}}
+</style></head><body>
+
+<video id="camBg" autoplay playsinline muted></video>
+<canvas id="gl"></canvas>
+
+<header class="top">
+  <div class="brand">NEON · HYPER-AR GPU ENGINE</div>
+  <nav class="nav">
+    <a href="./index.html">360° Kumaş</a>
+    <a href="./yanki-23site-vitrin.html">23 Site Vitrin</a>
+    <a href="./baska-istanbul-atasehir.html">Ataşehir 3-Blok</a>
+    <a href="./yds-prxs-3d.html">YDS 3D</a>
+    <a href="./gpt.json">GPT</a>
+  </nav>
+</header>
+
+<section class="copy">
+  <h1 id="hTitle">Gerçekliğin<br>Ötesine Dokun.</h1>
+  <p id="hSub">Gerçek zamanlı GPU Raymarching SDF ışık kırılımı, 12-bant renk spektrumu ve tek tıkla canlı kamera AR geçişi.</p>
+</section>
+
+<aside class="hud">
+  <b>GPU WEBGL2 SDF RAYMARCH</b><br>
+  <b>SÜRÜKLE</b> · 360° UZAMSAL YÖRÜNGE<br>
+  <span id="fpsHud">60 FPS · 12-BANT GAMUT</span>
+</aside>
+
+<div class="dock">
+  <button class="pbtn on" onclick="setMode(0,this)">1 · Hyper-İpek</button>
+  <button class="pbtn" onclick="setMode(1,this)">2 · Ataşehir 3-Blok</button>
+  <button class="pbtn" onclick="setMode(2,this)">3 · YDS Karbon</button>
+  <button class="pbtn" onclick="setMode(3,this)">4 · GAIA Küre</button>
+  <label class="ctrl">Enerji <input id="energy" type="range" min="1" max="30" value="14"></label>
+  <button class="pbtn" id="arBtn" onclick="toggleAR()">📷 AR Kamera</button>
+</div>
+
+<script>
+var cv=document.getElementById("gl");
+var gl=cv.getContext("webgl2",{alpha:true,antialias:false,powerPreference:"high-performance"});
+var mode=0, yaw=0.4, pitch=0.15, drag=false, lx=0, ly=0, t0=performance.now(), arOn=false, stream=null;
+var titles=[
+  ["Gerçekliğin<br>Ötesine Dokun.","Gerçek zamanlı GPU Raymarching SDF ışık kırılımı, 12-bant renk spektrumu ve canlı kamera AR geçişi."],
+  ["Ataşehir Modern<br>3-Blok Alanı.","Üç yükselen mimari monolit ve çevresinde dönen altın uzamsal yörünge — sıfır harita, saf GPU hacmi."],
+  ["YDS × PRXS<br>Karbon Refleks.","Yüksek mukavemetli geometrik çekirdek, ayna zemin Fresnel yansıması ve taktik ışık kırılımı."],
+  ["GAIA · 23 Site<br>Işık Çekirdeği.","23 canlı alan adını tek uzamsal merkeze bağlayan sıvı kristal kuantum küresi."]
+];
+function setMode(m,el){
+  mode=m;
+  document.querySelectorAll(".dock .pbtn").forEach(function(b){if(b.id!=="arBtn")b.classList.remove("on");});
+  if(el) el.classList.add("on");
+  document.getElementById("hTitle").innerHTML=titles[m][0];
+  document.getElementById("hSub").textContent=titles[m][1];
+}
+async function toggleAR(){
+  var v=document.getElementById("camBg"), btn=document.getElementById("arBtn");
+  if(!arOn){
+    try{
+      stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"},audio:false});
+      v.srcObject=stream; v.classList.add("on"); arOn=true; btn.classList.add("on");
+    }catch(e){btn.textContent="📷 Kamera İzni Yok";}
+  }else{
+    if(stream) stream.getTracks().forEach(function(tr){tr.stop();});
+    v.srcObject=null; v.classList.remove("on"); arOn=false; btn.classList.remove("on");
+  }
+}
+cv.addEventListener("pointerdown",function(e){drag=true;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(e.pointerId);});
+cv.addEventListener("pointerup",function(){drag=false;});
+cv.addEventListener("pointermove",function(e){if(drag){yaw+=(e.clientX-lx)*0.008;pitch=Math.max(-0.9,Math.min(0.9,pitch+(e.clientY-ly)*0.006));lx=e.clientX;ly=e.clientY;}});
+
+if(gl){
+  var vs=`#version 300 es
+  in vec2 p; out vec2 uv;
+  void main(){ uv=p; gl_Position=vec4(p,0.0,1.0); }`;
+  var fs=`#version 300 es
+  precision highp float;
+  in vec2 uv; out vec4 fragColor;
+  uniform vec2 u_res; uniform float u_time; uniform vec2 u_rot; uniform float u_mode; uniform float u_energy; uniform float u_ar;
+
+  mat2 rot(float a){ float c=cos(a),s=sin(a); return mat2(c,-s,s,c); }
+  float sdBox(vec3 p, vec3 b){ vec3 q=abs(p)-b; return length(max(q,0.0))+min(max(q.x,max(q.y,q.z)),0.0); }
+  float sdTorus(vec3 p, vec2 t){ vec2 q=vec2(length(p.xz)-t.x,p.y); return length(q)-t.y; }
+  float smin(float a,float b,float k){ float h=clamp(0.5+0.5*(b-a)/k,0.0,1.0); return mix(b,a,h)-k*h*(1.0-h); }
+
+  float map(vec3 p){
+    float e=u_energy*0.08;
+    if(u_mode<0.5){
+      // 0: Hyper-Ipek 8D Sivi Kumas Heykeli
+      vec3 q=p; q.xz*=rot(u_time*0.25+q.y*0.6);
+      float w=sin(q.x*3.2+u_time*1.8)*cos(q.z*3.0-u_time*1.5)*0.16*e;
+      float d1=sdTorus(q.xzy, vec2(1.05+w, 0.30+0.06*sin(q.y*4.0+u_time)));
+      float d2=length(p-vec3(sin(u_time)*0.45,cos(u_time*0.7)*0.3,0.0))-0.48;
+      return smin(d1,d2,0.45);
+    } else if(u_mode<1.5){
+      // 1: Atasehir 3-Blok Monolit + Ust Halka
+      float b1=sdBox(p-vec3(-0.95,-0.1,0.0), vec3(0.26,0.95,0.26))-0.04;
+      float b2=sdBox(p-vec3(0.0,0.12,0.0), vec3(0.28,1.18,0.28))-0.04;
+      float b3=sdBox(p-vec3(0.95,-0.15,0.0), vec3(0.26,0.88,0.26))-0.04;
+      vec3 r=p; r.xy*=rot(0.22); r.xz*=rot(u_time*0.5);
+      float ring=sdTorus(r-vec3(0.0,0.4,0.0), vec2(1.55,0.045));
+      return min(min(b1,min(b2,b3)), ring);
+    } else if(u_mode<2.5){
+      // 2: YDS Karbon Cekirdek + Ayna Zemin
+      vec3 q=p; q.xz*=rot(u_time*0.4); q.xy*=rot(u_time*0.25);
+      float core=sdBox(q, vec3(0.72))-0.12;
+      float cut=length(q)-0.92;
+      float obj=max(core,-cut*0.45);
+      float flr=p.y+1.25;
+      return min(obj,flr);
+    } else {
+      // 3: GAIA 23-Site Kuantum Kuresi
+      vec3 q=p; q.xz*=rot(u_time*0.35);
+      float disp=sin(q.x*5.0+u_time*2.0)*sin(q.y*5.0-u_time*1.6)*sin(q.z*5.0+u_time)*0.12*e;
+      float sph=length(q)-(1.05+disp);
+      float halo=sdTorus(q.xzy, vec2(1.55,0.035));
+      return smin(sph,halo,0.18);
+    }
+  }
+
+  vec3 calcNormal(vec3 p){
+    vec2 e=vec2(0.002,-0.002);
+    return normalize(e.xyy*map(p+e.xyy)+e.yyx*map(p+e.yyx)+e.yxy*map(p+e.yxy)+e.xxx*map(p+e.xxx));
+  }
+
+  vec3 spectral12(float x){
+    // 12-bant genis gamut iridisans (Grape Soda + Emerald + Champagne Gold + Crimson)
+    vec3 a=vec3(0.42,0.22,0.58);
+    vec3 b=vec3(0.45,0.38,0.42);
+    vec3 c=vec3(1.0,1.0,0.85);
+    vec3 d=vec3(0.05,0.32,0.62);
+    return a+b*cos(6.28318*(c*x+d));
+  }
+
+  void main(){
+    vec2 p=(gl_FragCoord.xy-0.5*u_res)/min(u_res.x,u_res.y);
+    vec3 ro=vec3(0.0,0.15,3.55);
+    vec3 rd=normalize(vec3(p,-1.45));
+    ro.yz*=rot(u_rot.y); rd.yz*=rot(u_rot.y);
+    ro.xz*=rot(u_rot.x); rd.xz*=rot(u_rot.x);
+
+    float t=0.0, d=0.0;
+    bool hit=false;
+    for(int i=0;i<72;i++){
+      d=map(ro+rd*t);
+      if(d<0.002){hit=true;break;}
+      if(t>12.0) break;
+      t+=d*0.85;
+    }
+
+    vec3 bg=mix(vec3(0.02,0.02,0.04), vec3(0.11,0.05,0.19), clamp(1.0-length(p)*0.9,0.0,1.0));
+    vec3 col=bg;
+    float alpha=u_ar>0.5?0.18:1.0;
+
+    if(hit){
+      vec3 pos=ro+rd*t;
+      vec3 n=calcNormal(pos);
+      vec3 l1=normalize(vec3(2.2,2.8,2.4));
+      vec3 l2=normalize(vec3(-2.4,-1.2,1.6));
+      float diff1=max(dot(n,l1),0.0);
+      float diff2=max(dot(n,l2),0.0);
+      float fres=pow(1.0-max(dot(n,-rd),0.0),3.2);
+      vec3 specCol=spectral12(fres*1.2+pos.y*0.35+u_time*0.08);
+      vec3 baseCol=mix(vec3(0.18,0.07,0.39), vec3(0.84,0.70,0.45), fres);
+      float spec=pow(max(dot(reflect(-l1,n),-rd),0.0),36.0);
+      col=baseCol*(0.16+diff1*0.85)+specCol*(fres*0.95+diff2*0.4)+vec3(1.0,0.95,0.88)*spec*1.2;
+      col=mix(col, bg, smoothstep(5.5,11.5,t));
+      alpha=1.0;
+    }
+    col=pow(clamp(col,0.0,1.0), vec3(0.88));
+    fragColor=vec4(col, alpha);
+  }`;
+
+  function sh(type,src){var s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return s;}
+  var pr=gl.createProgram();
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));
+  gl.linkProgram(pr); gl.useProgram(pr);
+
+  var buf=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  var loc=gl.getAttribLocation(pr,"p"); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+
+  var uRes=gl.getUniformLocation(pr,"u_res"), uTime=gl.getUniformLocation(pr,"u_time"),
+      uRot=gl.getUniformLocation(pr,"u_rot"), uMode=gl.getUniformLocation(pr,"u_mode"),
+      uEnergy=gl.getUniformLocation(pr,"u_energy"), uAr=gl.getUniformLocation(pr,"u_ar");
+
+  function resize(){var dpr=Math.min(window.devicePixelRatio||1,1.75);cv.width=window.innerWidth*dpr;cv.height=window.innerHeight*dpr;gl.viewport(0,0,cv.width,cv.height);}
+  window.addEventListener("resize",resize); resize();
+
+  var frames=0, lastFps=performance.now();
+  function loop(now){
+    if(!drag) yaw+=0.004;
+    gl.uniform2f(uRes,cv.width,cv.height);
+    gl.uniform1f(uTime,(now-t0)*0.001);
+    gl.uniform2f(uRot,yaw,pitch);
+    gl.uniform1f(uMode,mode);
+    gl.uniform1f(uEnergy,+document.getElementById("energy").value);
+    gl.uniform1f(uAr,arOn?1.0:0.0);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    frames++;
+    if(now-lastFps>1000){
+      document.getElementById("fpsHud").textContent=frames+" FPS · WEBGL2 GPU SDF · 12-BANT";
+      frames=0; lastFps=now;
+    }
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+} else {
+  document.getElementById("fpsHud").textContent="WebGL2 desteklenmiyor";
+}
+</script></body></html>
