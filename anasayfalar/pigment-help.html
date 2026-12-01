@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>pigment.help · Yeni Ana Sayfa · Pigment Sanat &amp; Renk</title>
+<style>
+:root{
+  --gs-0:#F4E8FF;--gs-1:#C085FD;--gs-2:#9334EA;--gs-3:#6B22A8;--gs-4:#2E1165;
+  --acc:#EC4899;--acc2:#C085FD;--bg:#140614;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:var(--bg);color:var(--gs-0);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5;overflow-x:hidden}
+#bgc{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.62}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:24px 20px 96px}
+.topbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-radius:16px;background:rgba(46,17,101,.44);backdrop-filter:blur(14px);border:1px solid rgba(192,133,253,.28)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gs-0);font-weight:700;letter-spacing:.04em}
+.orb{width:12px;height:12px;border-radius:50%;background:radial-gradient(circle,var(--gs-0),var(--acc2),var(--acc));box-shadow:0 0 16px var(--acc)}
+.nav-pills{display:flex;flex-wrap:wrap;gap:8px}
+.nav-pills a{text-decoration:none;color:var(--gs-0);font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(147,52,234,.22);border:1px solid rgba(192,133,253,.35);transition:transform .15s,background .2s}
+.nav-pills a:hover{transform:translateY(-1px);background:rgba(147,52,234,.45)}
+.hero{margin-top:26px;padding:34px 28px;border-radius:24px;background:linear-gradient(145deg,rgba(46,17,101,.62),rgba(11,5,24,.78));border:1px solid rgba(192,133,253,.34);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2);background:rgba(147,52,234,.2);padding:5px 12px;border-radius:999px;border:1px solid rgba(192,133,253,.3)}
+h1{margin-top:14px;font-size:clamp(28px,5vw,48px);line-height:1.08;letter-spacing:-.02em;background:linear-gradient(90deg,#F4E8FF,var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin-top:12px;max-width:740px;color:#e4d4f8;font-size:15px}
+.cta-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:13px;font-weight:700;padding:11px 18px;border-radius:12px;color:#F4E8FF;background:linear-gradient(135deg,var(--acc),var(--gs-3));border:1px solid rgba(244,232,255,.35);transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(147,52,234,.45)}
+.btn.ghost{background:rgba(46,17,101,.55)}
+.meta-strip{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.meta-box{padding:12px 14px;border-radius:14px;background:rgba(11,5,24,.55);border:1px solid rgba(192,133,253,.2)}
+.meta-k{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--acc2)}
+.meta-v{font-size:13px;font-weight:700;margin-top:3px;color:var(--gs-0);word-break:break-word}
+section{margin-top:28px}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:12px}
+.sec-head h2{font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--gs-1)}
+.sec-head span{font-size:12px;color:#bda7dc}
+.grid-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.link-card{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:16px;text-decoration:none;color:var(--gs-0);background:rgba(46,17,101,.36);border:1px solid rgba(192,133,253,.24);transition:transform .15s,border-color .2s,background .2s}
+.link-card:hover{transform:translateY(-2px);border-color:var(--acc2);background:rgba(147,52,234,.28)}
+.lc-title{font-size:14px;font-weight:700}
+.lc-desc{font-size:12px;color:#cbb7e8}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{text-decoration:none;font-size:12px;font-weight:600;padding:7px 12px;border-radius:999px;color:var(--gs-0);background:rgba(46,17,101,.48);border:1px solid rgba(192,133,253,.25);transition:background .15s,border-color .15s}
+.chip:hover,.chip.active{background:linear-gradient(135deg,var(--acc),var(--gs-3));border-color:var(--gs-0)}
+.bridges{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.bridge-pill{display:flex;flex-direction:column;gap:2px;padding:11px 14px;border-radius:14px;text-decoration:none;background:rgba(11,5,24,.62);border:1px solid rgba(192,133,253,.22);transition:border-color .15s,transform .15s}
+.bridge-pill:hover{border-color:var(--acc2);transform:translateY(-1px)}
+.bp-fam{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}
+.bp-dom{font-size:13px;font-weight:700;color:var(--gs-0)}
+.handoff{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.ho-card{padding:13px 15px;border-radius:14px;background:rgba(46,17,101,.32);border:1px dashed rgba(192,133,253,.35)}
+.ho-role{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}
+.ho-note{font-size:12px;color:#d8c7f2;margin-top:4px}
+.old-ver{position:fixed;right:14px;bottom:14px;z-index:10;text-decoration:none;font-size:11px;font-weight:600;padding:6px 11px;border-radius:999px;color:#d8c7f2;background:rgba(11,5,24,.78);backdrop-filter:blur(10px);border:1px solid rgba(192,133,253,.35);opacity:.82;transition:opacity .2s}
+.old-ver:hover{opacity:1;color:#fff;border-color:#F4E8FF}
+</style>
+</head>
+<body data-domain="pigment.help" data-family="pigment" data-kok="ToiJi">
+<canvas id="bgc" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../76-site-ag.html"><span class="orb"></span><span>pigment.help</span></a>
+    <nav class="nav-pills" aria-label="Ana Bağlantılar">
+      <a href="../76-site-ag.html">🌐 76-Site Ağı</a>
+      <a href="../hyper-ar-portal.html">✨ Hyper-AR 3B</a>
+      <a href="../yanki-23site-vitrin.html">📡 23-Site Vitrin</a>
+      <a href="https://pigment.help/" target="_blank" rel="noopener">↗ Canlı Alan Adı</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="hero" data-slot="claude-ux-sim">
+      <span class="eyebrow">ToiJi · Pigment Sanat &amp; Renk · CANLI 200</span>
+      <h1>pigment.help</h1>
+      <p class="lead">
+        76 benzersiz alan adını birbirine bağlayan birleşik ana sayfa ve ara sayfa geçidi.
+        Mevcut canlı sayfaya dokunmadan yeni nesil 12-bant geniş gamut spektrum temeli, ara sayfa yönlendirmeleri ve aileler arası canlı bağlantı ağıyla yayında.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="https://pigment.help/" target="_blank" rel="noopener">Canlı Siteyi Aç ↗</a>
+        <a class="btn ghost" href="../76-site-ag.html">Tüm 76 Site Haritası</a>
+        <a class="btn ghost" href="../hyper-ar-portal.html">3B / Hyper-AR Sahne</a>
+      </div>
+      <div class="meta-strip" data-slot="science-nirvana">
+        <div class="meta-box"><div class="meta-k">Aile / Kök</div><div class="meta-v">ToiJi / pigment</div></div>
+        <div class="meta-box"><div class="meta-k">Yayın Durumu</div><div class="meta-v">CANLI 200</div></div>
+        <div class="meta-box"><div class="meta-k">Proje Eşleşmesi</div><div class="meta-v">pigment-help</div></div>
+        <div class="meta-box"><div class="meta-k">Kardeş Site Bağlantısı</div><div class="meta-v">7 Site · 10 Aile Köprüsü</div></div>
+      </div>
+    </article>
+
+    <section aria-labelledby="sub-h">
+      <div class="sec-head">
+        <h2 id="sub-h">Ara Sayfalar ve Canlı Geçitler</h2>
+        <span>7 doğrudan bağlantı</span>
+      </div>
+      <div class="grid-links"><a class="link-card" href="../76-site-ag.html"><span class="lc-title">76-Site Ana Bağlantı Ağı</span><span class="lc-desc">Tüm 76 site ve ara sayfa haritası</span></a><a class="link-card" href="../hyper-ar-portal.html"><span class="lc-title">Hyper-AR WebGL2 Portal</span><span class="lc-desc">Gerçek zamanlı SDF 3B + AR kamera</span></a><a class="link-card" href="../yanki-23site-vitrin.html"><span class="lc-title">YaNKI 23-Site Canlı Vitrin</span><span class="lc-desc">Canlı durum ve sahne vitrini</span></a><a class="link-card" href="https://pigment.help/zirve/" target="_blank" rel="noopener"><span class="lc-title">Zirve Ara Sayfa</span><span class="lc-desc">Site içi zirve giriş katmanı</span></a><a class="link-card" href="https://pigment.help/zirve/sahne.html" target="_blank" rel="noopener"><span class="lc-title">3B Sahne Katmanı</span><span class="lc-desc">WebGPU / WebGL2 sahne hedefi</span></a><a class="link-card" href="https://pigment.help/zirve/vektor.svg" target="_blank" rel="noopener"><span class="lc-title">Vektör Kimlik</span><span class="lc-desc">12-bant vektör mühür</span></a><a class="link-card" href="https://pigment.help/llms.txt" target="_blank" rel="noopener"><span class="lc-title">Makine Okunur Katalog</span><span class="lc-desc">llms.txt keşif protokolü</span></a></div>
+    </section>
+
+    <section aria-labelledby="sib-h">
+      <div class="sec-head">
+        <h2 id="sib-h">Pigment Sanat &amp; Renk · Kardeş Siteler</h2>
+        <span>Aynı aile içindeki tüm ana sayfalar</span>
+      </div>
+      <div class="chips"><a class="chip" href="pigment-forum.html">pigment.forum</a><a class="chip active" href="pigment-help.html">pigment.help</a><a class="chip" href="pigment-makeup.html">pigment.makeup</a><a class="chip" href="pigment-media.html">pigment.media</a><a class="chip" href="pigment-rest.html">pigment.rest</a><a class="chip" href="pigment-tattoo.html">pigment.tattoo</a><a class="chip" href="pingment-garden.html">pingment.garden</a></div>
+    </section>
+
+    <section aria-labelledby="br-h">
+      <div class="sec-head">
+        <h2 id="br-h">Diğer Ailelere Canlı Köprüler</h2>
+        <span>Siteler arası tam ağ bağlantısı</span>
+      </div>
+      <div class="bridges"><a class="bridge-pill" href="1903-gospor-com.html"><span class="bp-fam">Codekafa · 1903</span><span class="bp-dom">1903.gospor.com</span></a><a class="bridge-pill" href="afair-live.html"><span class="bp-fam">YaNKI · AtAsehir</span><span class="bp-dom">afair.live</span></a><a class="bridge-pill" href="aios-forum.html"><span class="bp-fam">Codekafa · tabut</span><span class="bp-dom">aios.forum</span></a><a class="bridge-pill" href="auroraluxury-co-uk.html"><span class="bp-fam">Codekafa · selin</span><span class="bp-dom">auroraluxury.co.uk</span></a><a class="bridge-pill" href="desreklam-com.html"><span class="bp-fam">YaNKI · iji</span><span class="bp-dom">desreklam.com</span></a><a class="bridge-pill" href="emre-ertanaraz-com.html"><span class="bp-fam">YaNKI · Gaia</span><span class="bp-dom">emre.ertanaraz.com</span></a><a class="bridge-pill" href="mert-cafe.html"><span class="bp-fam">ToiJi · mert</span><span class="bp-dom">mert.cafe</span></a><a class="bridge-pill" href="vav-center.html"><span class="bp-fam">ToiJi · vav</span><span class="bp-dom">vav.center</span></a><a class="bridge-pill" href="zehra-cevik-com.html"><span class="bp-fam">ToiJi · zehra</span><span class="bp-dom">zehra-cevik.com</span></a></div>
+    </section>
+
+    <section aria-labelledby="ho-h">
+      <div class="sec-head">
+        <h2 id="ho-h">4-Hat Üretim Senkronu</h2>
+        <span>Devir kancaları hazır</span>
+      </div>
+      <div class="handoff">
+        <div class="ho-card"><div class="ho-role">Codex · Temel</div><div class="ho-note">Semantik HTML5 omurga ve genişletilebilir veri kancaları.</div></div>
+        <div class="ho-card"><div class="ho-role">Gemini / NEON · Canlı Ağ</div><div class="ho-note">76 ana sayfa + ara sayfalar + siteler arası bağlantılar canlı yayında.</div></div>
+        <div class="ho-card"><div class="ho-role">Claude · UI/UX & Simülasyon</div><div class="ho-note">data-slot="claude-ux-sim" üzerinde ileri animasyon ve mikro-etkileşim katmanı.</div></div>
+        <div class="ho-card"><div class="ho-role">Science · Bilimsel Doğrulama</div><div class="ho-note">data-slot="science-nirvana" üzerinde metrik, spektroskopi ve doğrulama katmanı.</div></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<a class="old-ver" href="https://pigment.help/" target="_blank" rel="noopener">eski sürüm</a>
+
+<script>
+(()=>{
+  const c=document.getElementById('bgc');
+  const ctx=c.getContext('2d');
+  if(!ctx)return;
+  let w=0,h=0,t=0;
+  function rs(){w=c.width=window.innerWidth;h=c.height=window.innerHeight;}
+  window.addEventListener('resize',rs,{passive:true});rs();
+  const pts=Array.from({length:28},(_,i)=>({x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.0006,vy:(Math.random()-.5)*.0006,r:1.4+(i%3)}));
+  function draw(){
+    t+=0.008;
+    ctx.clearRect(0,0,w,h);
+    const g=ctx.createRadialGradient(w*.22,h*.18,20,w*.5,h*.5,Math.max(w,h)*.85);
+    g.addColorStop(0,'#EC489933');
+    g.addColorStop(0.5,'#2E116522');
+    g.addColorStop(1,'transparent');
+    ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+    for(const p of pts){
+      p.x=(p.x+p.vx+1)%1;p.y=(p.y+p.vy+1)%1;
+      const px=p.x*w,py=p.y*h;
+      ctx.beginPath();ctx.arc(px,py,p.r,0,Math.PI*2);
+      ctx.fillStyle='#C085FD88';ctx.fill();
+    }
+    ctx.strokeStyle='#EC48992a';ctx.lineWidth=1;
+    for(let i=0;i<pts.length;i++){
+      for(let j=i+1;j<pts.length;j++){
+        const dx=(pts[i].x-pts[j].x)*w,dy=(pts[i].y-pts[j].y)*h;
+        if(dx*dx+dy*dy<26000){
+          ctx.beginPath();ctx.moveTo(pts[i].x*w,pts[i].y*h);ctx.lineTo(pts[j].x*w,pts[j].y*h);ctx.stroke();
+        }
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,693 @@
+{
+  "surum": "r35",
+  "toplam_site": 76,
+  "aile_sayisi": 10,
+  "ana_ag_url": "https://ertan-design.github.io/argon-ryte-canli/76-site-ag.html",
+  "yasak_kelime_ihlali": 0,
+  "siteler": [
+    {
+      "domain": "1903.gospor.com",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://1903.gospor.com/zirve/index.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/1903-gospor-com.html",
+      "sha256": "cde2b065ec08aa5d0baf1c7d63e56bd29810a9cd11ff1e221fd5f3c8e30f2d24"
+    },
+    {
+      "domain": "1923.media",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://1923.media/zirve/index.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/1923-media.html",
+      "sha256": "5e8e7f9798c6ffb814449bab1554a82df500de6daee7cfb33809c3ad951d83f8"
+    },
+    {
+      "domain": "afair.live",
+      "family": "AtAsehir",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.afair.live/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/afair-live.html",
+      "sha256": "98234ab1fc463d93fad8188bd6f9f6c8aa24d8674a12531510388e6bda7ccd5d"
+    },
+    {
+      "domain": "afair.studio",
+      "family": "AtAsehir",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.afair.studio/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/afair-studio.html",
+      "sha256": "cdc5d33767dff372b22dc117b4fa12cbd0ce65b4db2281559a035335b7afabb2"
+    },
+    {
+      "domain": "aios.forum",
+      "family": "tabut",
+      "kok": "Codekafa",
+      "status": "DNS/TLS BEKLİYOR",
+      "live_url": "https://aios.forum/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/aios-forum.html",
+      "sha256": "f4170ca22de922ded0217a5e0c10924e30090e2eeca6d19faa6c2834769b1c85"
+    },
+    {
+      "domain": "atasehir.info",
+      "family": "AtAsehir",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://atasehir.info/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/atasehir-info.html",
+      "sha256": "ed1a2ed485d106cfd876cede230f5b397770b99ed1cd636f4612c920d72659b5"
+    },
+    {
+      "domain": "atasehirmodern.com",
+      "family": "AtAsehir",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://atasehirmodern.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/atasehirmodern-com.html",
+      "sha256": "7ac83454006cf7ba1c6ee770757c8c3753ad916ec1bac3daa9fbac8d321ae140"
+    },
+    {
+      "domain": "auroraluxury.co.uk",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://auroraluxury.co.uk/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/auroraluxury-co-uk.html",
+      "sha256": "89b43946c5f22c611b039874784967c286dcb02de6ddb538b39bbf437c58fc41"
+    },
+    {
+      "domain": "base.domains",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "DNS/TLS BEKLİYOR",
+      "live_url": "https://base.domains/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/base-domains.html",
+      "sha256": "86e29cb531bda07a305c8af4e8c72bf2e6f9b0705236405b7f64936ff2386445"
+    },
+    {
+      "domain": "baskaistanbulyok.com",
+      "family": "AtAsehir",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://baskaistanbulyok.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/baskaistanbulyok-com.html",
+      "sha256": "ffb2ff83af621ed9e80f545517e87f7f93c3eeddc67b82b19d06611cb36cf2c6"
+    },
+    {
+      "domain": "besiktas.gospor.com",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://besiktas.gospor.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/besiktas-gospor-com.html",
+      "sha256": "f3190e35d6882e1e2b5fc4e857d92a9adae3331710f24fea247d087192d6a06b"
+    },
+    {
+      "domain": "codekafa.com",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://www.codekafa.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/codekafa-com.html",
+      "sha256": "02b747ac4a3787170e3095fac9bed967b5df601d472f1baa056fff0b58921b2b"
+    },
+    {
+      "domain": "desreklam.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://desreklam.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/desreklam-com.html",
+      "sha256": "c19e61db2d8c2d036116f90d99f5cd0bcfdca0f5fc65bb2a983298c7215fb4a5"
+    },
+    {
+      "domain": "ekur.events",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://ekur.events/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/ekur-events.html",
+      "sha256": "e17813a3037f81695205cfb30c944e849ae6b6368ad19cf10b9f2e7eaa319c0a"
+    },
+    {
+      "domain": "ekur.org",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://ekur.org/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/ekur-org.html",
+      "sha256": "49de60c5e963da36cc1ab59221f87e15a9b0292a009d3256b74c6d437727d033"
+    },
+    {
+      "domain": "emre.ertanaraz.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://emre.ertanaraz.com/emre",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/emre-ertanaraz-com.html",
+      "sha256": "d6d16e3cebfa488eae775863ee77c71ce00911f4da2ea1b458c4372a5787ef87"
+    },
+    {
+      "domain": "enlil.community",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://enlil.community/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/enlil-community.html",
+      "sha256": "9902ac9f8b2e4102dc6530e2b4209e2494c785957794fa6bc50f8303afa3aece"
+    },
+    {
+      "domain": "ertanaraz.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://ertanaraz.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/ertanaraz-com.html",
+      "sha256": "80723845723c3136247339505187c0394c2543fc921cd3e07a286a480df9bb8d"
+    },
+    {
+      "domain": "fenerbahce.gospor.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://fenerbahce.gospor.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/fenerbahce-gospor-com.html",
+      "sha256": "18b1f01ade6242a6e2a3178b1d51967895285ebfaafe1abca8e47fa8dab37e45"
+    },
+    {
+      "domain": "ggmes.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.ggmes.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/ggmes-com.html",
+      "sha256": "9abf8040e73c063fe6808bd2bc884a19dd03c684a57ae866456c4e8f9f5cea5d"
+    },
+    {
+      "domain": "gospor.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.gospor.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/gospor-com.html",
+      "sha256": "95faa233521d2deb157929bf9850b9687472b0a1f9d20aa07ab435a0d5663c63"
+    },
+    {
+      "domain": "hasat.online",
+      "family": "tabut",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://www.hasat.online/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/hasat-online.html",
+      "sha256": "5e72c4a5d18b61f5fe2f3ff4d669477943be1a7f3017775799c111c49715291e"
+    },
+    {
+      "domain": "kristal.ertanaraz.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://kristal.ertanaraz.com/kristal",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/kristal-ertanaraz-com.html",
+      "sha256": "cafe9d322c337b40420f97811302c1c6d4286f00dadc4f88182fc8a13cd14dd3"
+    },
+    {
+      "domain": "kutu.ertanaraz.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://kutu.ertanaraz.com/kutu",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/kutu-ertanaraz-com.html",
+      "sha256": "c2cc3d3001331d8c5c7b46837b2136e6faea7442f9d0034b252c4490d24bdb55"
+    },
+    {
+      "domain": "macrotein.com",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://macrotein.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/macrotein-com.html",
+      "sha256": "d20921511a304282f030b231bed5f5478ab54ee71111635ecd62063c700336b0"
+    },
+    {
+      "domain": "meridyen.ertanaraz.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://meridyen.ertanaraz.com/rytela_meridyen",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/meridyen-ertanaraz-com.html",
+      "sha256": "d2fa7a2dcde3177f0f1e17372810ea4afe0ca0de25dcf5102e7fbd3d2f2c12e6"
+    },
+    {
+      "domain": "mert.cafe",
+      "family": "mert",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://mert.cafe/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/mert-cafe.html",
+      "sha256": "43c7824472503153fdd7c15d414d6f36e96aab9412e58347e75aaa44ab0954b8"
+    },
+    {
+      "domain": "mert.center",
+      "family": "mert",
+      "kok": "ToiJi",
+      "status": "YÖNLENDİRME 200",
+      "live_url": "https://nami-sekiz-atolye-20261201.vercel.app/mert-center/alan.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/mert-center.html",
+      "sha256": "2a890e94633e9159b84e45d9291009fcaf571cb6eb5cf6529a6af5ea3448da5e"
+    },
+    {
+      "domain": "mert.city",
+      "family": "mert",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://mert.city/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/mert-city.html",
+      "sha256": "db289d479994cbbdc99281b08713f5e6cec5a255a18e543588246a1ac1fbcbcb"
+    },
+    {
+      "domain": "mert.ink",
+      "family": "mert",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://mert.ink/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/mert-ink.html",
+      "sha256": "fc402fcf6e6127dc8f8ee5c3f55c2b92aaab9b55b5956d6f919164cc09781bcb"
+    },
+    {
+      "domain": "mert.mobi",
+      "family": "mert",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://mert.mobi/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/mert-mobi.html",
+      "sha256": "4a84326dd7c5b1eba3c2804e552e8c2da8b63ff1d88cd799585b5d3a48bead5b"
+    },
+    {
+      "domain": "mert.rent",
+      "family": "mert",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://mert.rent/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/mert-rent.html",
+      "sha256": "df2005279c6a683d6cd1b9ac9c7cdb8cbe53fe29e1c6cef48aec09974eaf4b4d"
+    },
+    {
+      "domain": "metasfer.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.metasfer.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/metasfer-com.html",
+      "sha256": "8d5ea398812f9ca8b1e1487af10a0a54defd9732c0392fb33a1cf3b2fe3ac9e9"
+    },
+    {
+      "domain": "modernatasehir.com",
+      "family": "AtAsehir",
+      "kok": "YaNKI",
+      "status": "YEDEK ERİŞİM",
+      "live_url": "https://ertanaraz.com/modern-atasehir-pilot.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/modernatasehir-com.html",
+      "sha256": "28e4485f714ed540dfcba08c35c788cfd4eca3da4cfdf7dba427e339fd1c0b8e"
+    },
+    {
+      "domain": "nippur.club",
+      "family": "AtAsehir",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://nippur.club/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/nippur-club.html",
+      "sha256": "ab91c981ea59fd2c5b28f0839f262b2de0b52b367b0ec0bb7b4a108760a6ef15"
+    },
+    {
+      "domain": "omega.ertanaraz.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://omega.ertanaraz.com/omega",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/omega-ertanaraz-com.html",
+      "sha256": "b2924c4b51f66c216e387758c1a99bb752c1714b68339baed93de272d7637ffa"
+    },
+    {
+      "domain": "pazar.live",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://www.pazar.live/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pazar-live.html",
+      "sha256": "fafefbbf897aae9d7a9eef4518dc91df3c742caaecd7664e6de1475234dd0ece"
+    },
+    {
+      "domain": "pigment.food",
+      "family": "mert",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://pigment.food/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pigment-food.html",
+      "sha256": "c42b9c7ca28efee27094f0bac7b13438a7fa35b12eb5e07171f4f4a0b103de99"
+    },
+    {
+      "domain": "pigment.forum",
+      "family": "pigment",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://pigment.forum/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pigment-forum.html",
+      "sha256": "9e66140c9700f9de02115c15aedbb16b2e783926b3a8acf18e68590cc5f26260"
+    },
+    {
+      "domain": "pigment.help",
+      "family": "pigment",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://pigment.help/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pigment-help.html",
+      "sha256": "e8c06f74027d437fb9d242e60c67725d6eef48efa954666774ed797b7662460c"
+    },
+    {
+      "domain": "pigment.makeup",
+      "family": "pigment",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://pigment.makeup/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pigment-makeup.html",
+      "sha256": "c15676ce4791c95c13aedaac755dec9f7f63aa960d79a317312d61a761b73d9c"
+    },
+    {
+      "domain": "pigment.media",
+      "family": "pigment",
+      "kok": "ToiJi",
+      "status": "YAKINDA 200",
+      "live_url": "https://pigment.media/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pigment-media.html",
+      "sha256": "7ffc6c82841dd14b476aba8bce6dc31027ed0306fb8e84364f33bf94294f339c"
+    },
+    {
+      "domain": "pigment.rest",
+      "family": "pigment",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://pigment.rest/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pigment-rest.html",
+      "sha256": "c5c082c0ceb75192fbf55ca54ed82eb45ff0e4cb0cd5ff71ac4f11a40b6db9da"
+    },
+    {
+      "domain": "pigment.tattoo",
+      "family": "pigment",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://pigment.tattoo/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pigment-tattoo.html",
+      "sha256": "beaacf87434ae74da518abd15b1486e61bd0090cbbcc1afd0f547c64078a1a75"
+    },
+    {
+      "domain": "pingment.garden",
+      "family": "pigment",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://pingment.garden/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pingment-garden.html",
+      "sha256": "2caa9775780fc6b644ba34054143bee8ddddf3ff1cfc37d09ad23daead16cb40"
+    },
+    {
+      "domain": "prxs.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.prxs.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/prxs-com.html",
+      "sha256": "ff385214957df459ead754830401e74484ccc7f743633845c6d2bdefd134618f"
+    },
+    {
+      "domain": "pureaker.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.pureaker.com/3d/cikti_ornek/forms/pureaker_panel.html?id=2015213",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/pureaker-com.html",
+      "sha256": "fa0abce794e7f011d8573e38322b00f9d5ec579284dcf8873960b744b09c65bd"
+    },
+    {
+      "domain": "ryte-kapasite.ertanaraz.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://ryte-kapasite.ertanaraz.com/ryte-kapasite.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/ryte-kapasite-ertanaraz-com.html",
+      "sha256": "7280664e0f3e77e9582254e030a092003924bbf26c5c3a32a4a9523267cd5ce0"
+    },
+    {
+      "domain": "ryte.click",
+      "family": "tabut",
+      "kok": "Codekafa",
+      "status": "DNS/TLS BEKLİYOR",
+      "live_url": "https://ryte.click/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/ryte-click.html",
+      "sha256": "7659d3d4fe316dc710b98ace4f90d3dce86e230af6da23a492795b2047dd3b5c"
+    },
+    {
+      "domain": "sarahvictorialtd.com",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://sarahvictorialtd.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/sarahvictorialtd-com.html",
+      "sha256": "f939519b70155513481a12219b71d4b832d122609ae60d3b8f623674973108a6"
+    },
+    {
+      "domain": "selinahbap.com",
+      "family": "Gaia",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://www.selinahbap.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/selinahbap-com.html",
+      "sha256": "4dc8d8153bcc86883d2bcd19f07e65e75212ecc5053b85e4131d035521f80c1b"
+    },
+    {
+      "domain": "siagmbh.com",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://siagmbh.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/siagmbh-com.html",
+      "sha256": "73e0f04d017b5e45b0f2b7e583264a9f7a2ea748488a2a8c0872cc71f09c7ac9"
+    },
+    {
+      "domain": "sistem.help",
+      "family": "1903",
+      "kok": "Codekafa",
+      "status": "YAKINDA 200",
+      "live_url": "https://sistem.help/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/sistem-help.html",
+      "sha256": "5473d4d30aee538e56948c9f181db8289066a3f58c2c8dad7a3120fdb9c73b95"
+    },
+    {
+      "domain": "tarim.online",
+      "family": "tabut",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://www.tarim.online/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/tarim-online.html",
+      "sha256": "2fecc8960fde03afc20dc5803bdb973bb3d3056c16dfd140282092e9b790c0b2"
+    },
+    {
+      "domain": "terfi27.ertanaraz.com",
+      "family": "iji",
+      "kok": "YaNKI",
+      "status": "CANLI 200",
+      "live_url": "https://terfi27.ertanaraz.com/terfi27",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/terfi27-ertanaraz-com.html",
+      "sha256": "261b4977befc91f6273e41cc8fef8ea281354521d26264e43c5fe2b45221f1f7"
+    },
+    {
+      "domain": "toiji.com",
+      "family": "tabut",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://toiji.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/toiji-com.html",
+      "sha256": "59e3760c22e609bec379ac02a243c9bd2aa0dbd180cf62874e5a7c0f854d890a"
+    },
+    {
+      "domain": "usludur.com",
+      "family": "tabut",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://usludur.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/usludur-com.html",
+      "sha256": "e05a23443ad4b14c3c3f494b7f5069e2dd28a71bbcc1efb819107c58723b2be2"
+    },
+    {
+      "domain": "vav.center",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "YÖNLENDİRME 200",
+      "live_url": "https://nami-sekiz-atolye-20261201.vercel.app/vav-center/alan.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-center.html",
+      "sha256": "ff8ad65b8829cded63b232d9a0009cef2b9acc56a28fc5771401ab732a6e5be1"
+    },
+    {
+      "domain": "vav.enterprises",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://vav.enterprises/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-enterprises.html",
+      "sha256": "59e5830e70569ad118d10f6f10a58d33318efdd146551d740964f2a19689de14"
+    },
+    {
+      "domain": "vav.family",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://vav.family/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-family.html",
+      "sha256": "7fdf3e49270b7ef57323c15086691b171fbcfc5b91dee733cb56b3839bc219fe"
+    },
+    {
+      "domain": "vav.fitness",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://vav.fitness/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-fitness.html",
+      "sha256": "6cf4c8c3205a2a124bfeb05924c8b5ad2716acfca3ac8fae47c5e54bf9f48dd5"
+    },
+    {
+      "domain": "vav.motorcycles",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://vav.motorcycles/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-motorcycles.html",
+      "sha256": "3317077b769e3f9e1abb41ec162cb8df2628632df17eb082a5c771a0f7b9b25e"
+    },
+    {
+      "domain": "vav.ninja",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://vav.ninja/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-ninja.html",
+      "sha256": "70f84dd3f755ec6b4c6460ace661c7477b187171f58f5325b706788b3882e18e"
+    },
+    {
+      "domain": "vav.sale",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://vav.sale/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-sale.html",
+      "sha256": "0ceaccced140b8bb587e0cb66b55c7619d80dca1287fd5103addc767aeb3c75a"
+    },
+    {
+      "domain": "vav.solutions",
+      "family": "vav",
+      "kok": "ToiJi",
+      "status": "YÖNLENDİRME 200",
+      "live_url": "https://nami-sekiz-atolye-20261201.vercel.app/vav-solutions/alan.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/vav-solutions.html",
+      "sha256": "2e5337140370cb5c0704c147766ca63664d266e8d93ef2a55e5180505edf8212"
+    },
+    {
+      "domain": "victoriahomeuk.com",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://victoriahomeuk.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/victoriahomeuk-com.html",
+      "sha256": "ee30394c0ba9dee151ac83df6d3f046f36c2f3e62819c504e186707baaab6394"
+    },
+    {
+      "domain": "wallsbutik.com",
+      "family": "selin",
+      "kok": "Codekafa",
+      "status": "YEDEK ERİŞİM",
+      "live_url": "https://wallsbutik-com.vercel.app/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/wallsbutik-com.html",
+      "sha256": "7f9f588616b394d4b94c6426eb2fde8fbec49e892e58a3399058582675fc62b9"
+    },
+    {
+      "domain": "yayanteks.com",
+      "family": "tabut",
+      "kok": "Codekafa",
+      "status": "CANLI 200",
+      "live_url": "https://yayanteks.com/zirve/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/yayanteks-com.html",
+      "sha256": "61fe022272b3f1eb26acdba02fe3ca20ee49efd6cf0dc71312eebed80f23a429"
+    },
+    {
+      "domain": "zehra-cevik.com",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://zehra-cevik.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehra-cevik-com.html",
+      "sha256": "38d0e2d68bc20944d8f49cfec204978686ad5d4c99042da253e47ae68711ae9b"
+    },
+    {
+      "domain": "zehrac.com",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://zehrac.com/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehrac-com.html",
+      "sha256": "f172f60b6f819dc5261931083f889d10dd78d02cadf39633d0dd7ad18e70818d"
+    },
+    {
+      "domain": "zehracevik.com",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "YEDEK ERİŞİM",
+      "live_url": "https://nami-sekiz-atolye-20261201.vercel.app/zehracevik-com/kesif.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehracevik-com.html",
+      "sha256": "a9b6173119a2bbd7c6425a5b3226f6123a2e141bc5190b0495c2e26977afb232"
+    },
+    {
+      "domain": "zehracevik.live",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://zehracevik.live/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehracevik-live.html",
+      "sha256": "fcf979a63777d1efb9614be36ea732876738b5e2530d1949d081b57f4846b13a"
+    },
+    {
+      "domain": "zehracevik.net",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://zehracevik.net/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehracevik-net.html",
+      "sha256": "eef6791eb9a65894fd5d907cf7f7ee68fad236b2895e7628952be046395019fe"
+    },
+    {
+      "domain": "zehracevik.online",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "YÖNLENDİRME 200",
+      "live_url": "https://nami-sekiz-atolye-20261201.vercel.app/zehracevik-online/alan.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehracevik-online.html",
+      "sha256": "12a2eb93237c57d3c1697f78ec1aeaf4f4a9bd26dc17c6dd7acb3df4532d6f88"
+    },
+    {
+      "domain": "zehracevik.org",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "CANLI 200",
+      "live_url": "https://zehracevik.org/",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehracevik-org.html",
+      "sha256": "531a0b0848748c483802eb2b4a2ca5253bb5656c45758b49b1728442bfcb55f9"
+    },
+    {
+      "domain": "zehracevik.studio",
+      "family": "zehra",
+      "kok": "ToiJi",
+      "status": "YÖNLENDİRME 200",
+      "live_url": "https://nami-sekiz-atolye-20261201.vercel.app/zehracevik-studio/alan.html",
+      "yeni_anasayfa_url": "https://ertan-design.github.io/argon-ryte-canli/anasayfalar/zehracevik-studio.html",
+      "sha256": "aec3c9e2652a5261115ca5643063a291882ff484374bdba93f59c707318b942a"
+    }
+  ]
+}
